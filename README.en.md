@@ -93,7 +93,7 @@ Measured: running a 10,000-character piece as 7 chunked calls cost 610K tokens; 
 **Claude Code** (plugin marketplace, no clone):
 
 ```
-/plugin marketplace add epoko77-ai/im-not-ai
+/plugin marketplace add lgm1007/im-not-ai
 /plugin install humanize-korean@im-not-ai
 ```
 
@@ -107,7 +107,7 @@ copilot plugin install humanize-korean@im-not-ai
 **Claude Code / Codex CLI** (clone + script):
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai && ./install.sh
 ```
 
