@@ -47,7 +47,7 @@ im-not-ai/
 ├── CONTRIBUTORS.md
 ├── .claude-plugin/                # Claude 플러그인 + 마켓플레이스 매니페스트
 │   ├── plugin.json                # skills 필드 없음 — 루트 skills/·agents/ 기본 스캔 (marketplace source가 './'라 필드를 넣으면 기본 스캔을 대체한다 — test_runtime_boundary 가드)
-│   └── marketplace.json           # /plugin marketplace add epoko77-ai/im-not-ai
+│   └── marketplace.json           # /plugin marketplace add lgm1007/im-not-ai
 ├── gemini-extension.json          # Gemini CLI Extension 매니페스트
 ├── GEMINI.md                      # Gemini 에이전트 컨텍스트 (monolith 룰 인라인)
 ├── commands/                      # Gemini CLI 커스텀 명령 (/humanize-korean, /humanize, /humanize-scan, /humanize-redo)

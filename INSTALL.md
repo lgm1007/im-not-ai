@@ -37,9 +37,11 @@ Humanize KR은 **Claude Code**, **GitHub Copilot CLI**, **OpenAI Codex CLI**, **
 Claude Code 세션에서:
 
 ```
-/plugin marketplace add epoko77-ai/im-not-ai
+/plugin marketplace add lgm1007/im-not-ai
 /plugin install humanize-korean@im-not-ai
 ```
+
+> 원본 저장소(epoko77-ai/im-not-ai)의 마켓플레이스를 이미 추가했다면, 두 마켓플레이스의 이름이 `im-not-ai`로 같아서 추가가 거부됩니다. 원본에서 설치한 플러그인이 있으면 `/plugin uninstall humanize-korean`으로 먼저 제거하고, `/plugin marketplace remove im-not-ai`로 원본 마켓플레이스를 제거한 뒤 다시 추가하세요.
 
 - 설치 후 새 세션에서 `/humanize-korean`(또는 `/humanize`, `/humanize-scan`, `/humanize-redo`), 혹은 자연어 트리거("이 글 AI 티 없애줘"·"이 글 AI 같아?")로 발동.
 - 업데이트: `/plugin marketplace update im-not-ai` 후 `/plugin update humanize-korean`.
@@ -50,7 +52,7 @@ Claude Code 세션에서:
 ### 방법 ② 클론 + 스크립트
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ./install.sh --claude-only
 ```
@@ -122,7 +124,7 @@ copilot plugin install epoko77-ai/im-not-ai
 Codex 0.121.0 이상(1급 Skills 지원)이 필요합니다.
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ./install.sh --codex-only
 ```
@@ -134,7 +136,7 @@ cd im-not-ai
 ## 한 번에 양쪽 모두 (Claude + Codex + Gemini)
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ./install.sh            # 설치된 claude/codex/gemini를 자동 감지해 각각 연결
 ```
@@ -176,7 +178,7 @@ cd im-not-ai
 AI가 제안한 한글 커밋 메시지의 사무적·번역투 어휘를 다듬는 별도 스킬입니다. humanize-korean과 무관한 독립 기능이라 기본 설치·마켓플레이스 플러그인 범위(`skills/`) 밖 — `extras/skills/`에 따로 두고 명시 요청 시에만 설치합니다.
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ./install.sh --claude-only --extras
 ```
@@ -228,7 +230,7 @@ gemini extensions install https://github.com/epoko77-ai/im-not-ai.git
 ### 방법 ② 클론 + 스크립트
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ./install.sh --gemini-only
 ```

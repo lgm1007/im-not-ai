@@ -51,18 +51,19 @@ Copilot에서 `humanize-korean 스킬로 이 글의 AI 티를 없애줘:`처럼 
 **Claude Code — 플러그인 마켓플레이스 (클론 불필요, 권장)**
 
 ```
-/plugin marketplace add epoko77-ai/im-not-ai
+/plugin marketplace add lgm1007/im-not-ai
 /plugin install humanize-korean@im-not-ai
 ```
 
 새 세션에서 `/humanize-korean` (또는 자연어로 "이 글 AI 티 없애줘").
+원본 저장소의 마켓플레이스를 이미 추가했다면 이름이 같아서 추가가 거부됩니다. `/plugin marketplace remove im-not-ai`로 먼저 제거하세요([`INSTALL.md`](INSTALL.md#claude-code)).
 
 > **답변 문체도 바꿀 수 있습니다 (선택).** 플러그인에는 같은 룰북을 Claude Code가 답변을 쓰는 단계에 적용하는 output style `humanize-korean:natural-korean`이 들어 있습니다. `/output-style humanize-korean:natural-korean`으로 고르거나 settings에 `"outputStyle": "humanize-korean:natural-korean"`을 넣으면 적용됩니다. 자세한 내용: [`INSTALL.md`](INSTALL.md#답변-문체--natural-korean-output-style-선택)
 
 **Claude Code · Codex CLI — 클론 + 스크립트**
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ./install.sh            # 설치된 claude/codex 자동 감지 → 전역 심링크
 ```
@@ -195,7 +196,7 @@ codex --version
 ### 1. 리포 받기
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git
+git clone https://github.com/lgm1007/im-not-ai.git
 cd im-not-ai
 ```
 
@@ -247,7 +248,7 @@ Claude Code 사용자는 방법 A~C를, GitHub Copilot CLI 사용자는 방법 D
 본체가 이제 Claude Code Plugin/Marketplace를 **공식 지원**합니다. 클론 없이 마켓플레이스로 설치하세요:
 
 ```
-/plugin marketplace add epoko77-ai/im-not-ai
+/plugin marketplace add lgm1007/im-not-ai
 /plugin install humanize-korean@im-not-ai
 ```
 
@@ -275,7 +276,7 @@ Copilot은 별도의 **단일 호출 경로**를 사용합니다. Claude Code와
 본체가 이제 Codex CLI Skills를 **공식 지원**합니다. 리포 클론 후 한 줄이면 `~/.codex/skills/`에 연결됩니다:
 
 ```bash
-git clone https://github.com/epoko77-ai/im-not-ai.git && cd im-not-ai
+git clone https://github.com/lgm1007/im-not-ai.git && cd im-not-ai
 ./install.sh --codex-only
 ```
 
